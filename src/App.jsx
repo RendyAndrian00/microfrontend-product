@@ -1,5 +1,5 @@
-import Products from './Products'
+import { UsersPage } from "./page/UsersPage";
 
 export default function App() {
-  return <Products />
+  return <UsersPage />
 }
